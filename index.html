@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartografia Mítica | Gerador de Mapas de Fantasia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar">
+        <button id="btn-increase-font" aria-label="Aumentar fonte">A+</button>
+        <button id="btn-decrease-font" aria-label="Diminuir fonte">A-</button>
+        <button id="btn-contrast" aria-label="Alternar alto contraste"><i class="fa-solid to-contrast fa-moon"></i></button>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fa-solid fa-map-marked-alt"></i> Cartografia Mítica</a>
+            <a href="#cta" class="nav-btn">Criar Meu Mundo</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge">Tecnologia Procedural Avançada</span>
+                <h1>Dê vida aos seus mundos de <strong>fantasia</strong> em segundos.</h1>
+                <p>Gere mapas continentais, regionais ou de cidades com alta fidelidade para seus livros, campanhas de RPG e jogos. Customização total de relevo, reinos e estéticas medievais.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary">Começar Grátis <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#features" class="btn btn-secondary">Ver Recursos</a>
+                </div>
+                <div class="hero-trust">
+                    <p><i class="fa-solid fa-shield-halved"></i> Mais de 140.000 mundos criados por escritores e mestres de RPG.</p>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="map-preview-container">
+                    <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=800&q=80" alt="Visualização do mapa de fantasia estilizado" class="main-preview">
+                    <div class="floating-card text-card">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <div>
+                            <h4>Estilo Pergaminho</h4>
+                            <p>Renderizado em 4K</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </</header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que escolher o Cartografia Mítica?</h2>
+                <p>Unimos algoritmos de geração geográfica realistas com o visual artístico clássico dos grandes mapas da literatura fantástica.</p>
+            </div>
+            <div class="grid-features">
+                <div class="feature-card">
+                    <div class="icon-box"><i class="fa-solid fa-sliders"></i></div>
+                    <h3>Controle Geográfico Total</h3>
+                    <p>Ajuste o nível dos oceanos, a densidade de florestas, cadeias de montanhas e biomas com barras de controle simples e responsivas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box"><i class="fa-solid fa-file-export"></i></div>
+                    <h3>Exportação em Alta Resolução</h3>
+                    <p>Baixe seus mapas em PNG, JPEG ou vetores SVG de alta fidelidade prontos para impressão em pôsteres ou uso digital.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box"><i class="fa-solid fa-feather-pointed"></i></div>
+                    <h3>Gerador de Nomes Inteligente</h3>
+                    <p>Nomes baseados em culturas customizadas (Élfico, Nórdico, Anão, Medieval) criados instantaneamente para cidades e reinos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Estilos Visuais Impressionantes</h2>
+                <p>Escolha a atmosfera perfeita para a identidade visual do seu universo conceitual.</p>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel-track" id="carousel-track">
+                    </div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button id="carousel-next" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Perguntas Frequentes</h2>
+                <p>Tudo o que você precisa saber sobre as licenças e o uso dos mapas gerados.</p>
+            </div>
+            <div class="accordion" id="faq-accordion">
+                </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta-section">
+        <div class="cta-container">
+            <h2>Pronto para moldar o seu próprio universo?</h2>
+            <p>Junte-se a milhares de criadores de conteúdo, escritores de best-sellers e mestres de RPG. Crie o seu primeiro mapa detalhado em menos de 30 segundos.</p>
+            <form class="cta-form" onsubmit="event.preventDefault(); alert('Conta criada com sucesso! Iniciando gerador...');">
+                <input type="email" placeholder="Digite seu melhor e-mail" required aria-label="Endereço de e-mail">
+                <button type="submit" class="btn btn-primary">Gerar Mapa Agora <i class="fa-solid fa-wand-magic"></i></button>
+            </form>
+            <p class="cta-subtext"><i class="fa-solid fa-circle-check"></i> Não é necessário cartão de crédito. Uso comercial liberado.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Cartografia Mítica. Todos os direitos reservados.</p>
+            <p>Otimizado para conversão e alta performance.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
